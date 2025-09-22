@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KePePlay</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- LOGO KPP -->
+  <div style="text-align:center; margin:30px 0;">
+    <img src="https://files.catbox.moe/0sb1ye.png" alt="Logo KPP" width="180" />
+    <h1 style="font-family:sans-serif; color:#333;">Bienvenido a KPP</h1>
+  </div>
+
+  <header>
+    <nav>
+      <h1>KePePlay</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Inicio</a></li>
+        <li><a href="#about">Acerca de</a></li>
+        <li><a href="#contact">Contacto</a></li>
+        <li><a href="#videos">Videos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Sección principal -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Bienvenido a Mi Página Web</h2>
+        <p>Una página web simple creada con HTML, CSS y JavaScript</p>
+        <button id="interactive-btn" class="cta-button">¡Haz clic aquí!</button>
+      </div>
+    </section>
+
+    <!-- Acerca de -->
+    <section id="about" class="content-section">
+      <div class="container">
+        <h2>Acerca de</h2>
+        <p>
+          Esta es una página web simple que demuestra el uso de HTML para la estructura,
+          CSS para el diseño y JavaScript para la interactividad.
+        </p>
+        <div class="features">
+          <div class="feature-card">
+            <h3>HTML5</h3>
+            <p>Estructura semántica y moderna</p>
+          </div>
+          <div class="feature-card">
+            <h3>CSS3</h3>
+            <p>Diseño responsive y atractivo</p>
+          </div>
+          <div class="feature-card">
+            <h3>JavaScript</h3>
+            <p>Interactividad y funcionalidad</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contact" class="content-section">
+      <div class="container">
+        <h2>Contacto</h2>
+        <div class="contact-form">
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">Nombre:</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Mensaje:</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit">Enviar Mensaje</button>
+          </form>
+          <div id="form-message" class="form-message"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Videos (único bloque) -->
+    <section id="videos" class="content-section">
+      <div class="container">
+        <h2>Videos de prueba</h2>
+        <div class="video-grid">
+          <video src="https://www.w3schools.com/html/mov_bbb.mp4" controls width="320"></video>
+          <video src="https://www.w3schools.com/html/movie.mp4" controls width="320"></video>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mi KePePlay. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
